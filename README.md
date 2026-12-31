@@ -8,7 +8,7 @@ platform loads the raw spreadsheets into a star-schema warehouse, scores every
 customer with RFM segmentation and a leakage-free logistic-regression churn model,
 and serves the results through a FastAPI backend to a React dashboard.
 
-**Web demo:** [Deploy the full platform]((https://retail-customer-platform.onrender.com/)).
+**Web demo:** (https://retail-customer-platform.onrender.com/)
 
 ---
 
